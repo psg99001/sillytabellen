@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="sv"><head><meta charset="utf-8"><title>Sillytabellen</title>
-<meta name="claude:search" content="En levande tabell för fotbollsallsvenskan under försäsongen. Startar på förra årets poäng och flyttar lagen efter övergångar, tränare, harmoni, ekonomi, forumsnack, träningsmatcher och cupen, Europaspel, långtidsskador, form och flyt. Överst står veckans viktigaste händelser. Klicka på ett lag för att se varför, dra i datumreglaget för att se rörelsen. Snövitt, mörkblått och orange. Silly season-tabell, power ranking.">
+<meta name="claude:search" content="En levande tabell för fotbollsallsvenskan under försäsongen. Startar på förra årets poäng och flyttar lagen efter övergångar, tränare, harmoni, ekonomi, forumsnack, träningsmatcher och cupen, Europaspel, långtidsskador, form och flyt. Veckans viktigaste händelser och reglerna fälls ut under tabellen. Klicka på ett lag för att se varför, dra i datumreglaget för att se rörelsen. Snövitt, mörkblått och orange. Silly season-tabell, power ranking.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Barlow+Condensed:wght@600;700;800&display=swap">
 <style>
@@ -8,7 +8,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
-.w{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.w{max-width:1000px;margin:0 auto;padding-inline:max(16px,4vw)}
 h1,h2{line-height:1.05;margin:0;text-wrap:balance}h1,h2,.name,.r b,.pt{font-family:"Barlow Condensed","Arial Narrow",sans-serif}h2{font-size:32px;font-weight:700}
 a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid #ff5a1f;outline-offset:2px}
@@ -16,28 +16,22 @@ a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inheri
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-header{background:#0f2442;color:#fff;position:relative;overflow:hidden}
-header svg{position:absolute;inset:0;width:100%;height:calc(100% + 2px)}
-header .w{position:relative;padding-block:22px clamp(92px,9vw,170px)}
-header p{margin:10px 0 0;max-width:52ch}header .name{font-weight:800;font-size:26px;line-height:1;margin:0 0 14px;color:#ff9a70}
-@media(max-width:1000px){.goal{display:none}}
-@media(max-width:700px){.ball{transform:translate(330px,-4px)}header .w{padding-bottom:110px}}
-h1{font-size:clamp(40px,5.4vw,60px);line-height:.98;font-weight:800}
+header{background:linear-gradient(#0f2442,#234d80);color:#fff;position:relative;overflow:hidden}
+header svg{position:absolute;inset:auto 0 -2px;width:100%;height:clamp(84px,10vw,220px)}
+header .w{position:relative;padding-block:16px clamp(74px,8.6vw,170px)}
+header p{margin:10px 0 0;max-width:52ch}header .name{font-weight:800;font-size:24px;line-height:1;margin:0 0 8px;color:#ff9a70}
+@media(max-width:700px){.ball{transform:translate(330px,-4px)}header .w{padding-bottom:70px}}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:.98;font-weight:800}
 </style>
-<header><svg viewBox="0 0 1200 340" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0f2442"/><stop offset="1" stop-color="#2a5a92"/></linearGradient></defs>
-<rect width="1200" height="340" fill="url(#s)"/>
+<header><svg viewBox="0 220 1200 120" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
 <path d="M0 262Q300 236 620 258T1200 240V340H0Z" fill="#8fb4da"/>
-<g class="goal" fill="none" stroke="#fff" stroke-width="6"><path d="M850 250V120H1110V244"/></g>
-<g class="goal" stroke="#fff" stroke-opacity=".35"><path d="M876 122V248M902 122V248M928 122V247M954 122V247M980 122V246M1006 122V246M1032 122V245M1058 122V245M1084 122V244M852 146H1108M852 172H1108M852 198H1108M852 224H1108"/></g>
-<path class="goal" d="M843 120q134-18 274 0l-3-9q-136-16-268 0z" fill="#fff"/>
 <path d="M0 296Q340 268 700 290T1200 276V340H0Z" style="fill:var(--bg)"/>
 <g class="ball">
 <ellipse cx="800" cy="298" rx="40" ry="6" fill="#a9c4e0"/><circle cx="790" cy="268" r="30" fill="#ff5a1f"/><path d="M790 238a30 30 0 0 1 0 60 42 42 0 0 0 0-60" fill="#c93c08"/><path d="M782 255l14-3 7 12-9 11-13-5z" fill="#0f2442"/></g>
-<g fill="#fff"><circle cx="560" cy="60" r="3"/><circle cx="760" cy="50" r="3"/><circle cx="1150" cy="80" r="4"/><circle cx="980" cy="60" r="3"/><circle cx="1050" cy="30" r="3"/><circle cx="830" cy="90" r="3"/></g></svg>
-<div class="w"><p class="name">Sillytabellen</p><h1 id="hl">Allsvenskan, dag för dag</h1><p id="nt"></p></div></header>
+</svg>
+<div class="w"><p class="name">Sillytabellen</p><h1 id="hl">Allsvenskan, dag för dag</h1></div></header>
 <style>
-.ctl{display:flex;gap:8px 20px;align-items:center;flex-wrap:wrap;padding-block:18px 10px}.ctl b{min-width:12ch}
+.ctl{display:flex;gap:8px 20px;align-items:center;flex-wrap:wrap;padding-block:10px 6px}.ctl b{flex:1 0 12ch}[hidden]{display:none!important}
 input[type=range]{flex:1 1 200px;height:44px;accent-color:#ff5a1f}
 .r{border-top:1px solid var(--line)}
 .r>button{display:grid;grid-template-columns:28px 40px minmax(120px,180px) minmax(0,1fr) 52px 52px;gap:8px;align-items:center;width:100%;min-height:48px;background:none;border:0;padding:4px 6px;text-align:left;cursor:pointer}
@@ -49,23 +43,20 @@ input[type=range]{flex:1 1 200px;height:44px;accent-color:#ff5a1f}
 ul{list-style:none;margin:0;padding:0}li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:8px;padding-block:5px}li small{display:block;font-size:14px;color:var(--mut)}li b{text-align:right}
 @media(max-width:640px){.r>button{grid-template-columns:22px 34px minmax(0,1fr) 46px 46px;gap:6px;padding-inline:0}.tr{grid-column:3/6;grid-row:2;height:8px;margin-bottom:6px}.dt{padding-left:0;grid-template-columns:minmax(0,1fr)}}
 </style>
-<style>.wk{padding-block:14px 26px}
-@media(min-width:701px){.top{display:flex;flex-direction:column}.top main{order:-1}.top .w{width:100%}.wk{padding-top:36px}}
-@media(min-width:1040px){.top{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:44px;max-width:1240px;margin:auto;padding-inline:4vw}.top .w{padding-inline:0}.wk{padding-top:22px}}.wk ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 36px;margin-top:8px}.wk li{border-top:1px solid var(--line);padding-block:9px;grid-template-columns:40px minmax(0,1fr)}.wk li b{text-align:left;font-size:20px}</style>
-<div class="top"><section class="w wk"><h2>Viktigast senaste veckan</h2><ul id="wk"></ul></section>
-<main class="w"><div class="ctl"><b id="dl"></b><input id="day" type="range" min="0" max="1" value="1" aria-label="Datum"><span class="mt" style="flex:0 0 auto">Klicka på ett lag för att se varför</span></div>
+<main class="w"><div class="ctl" id="ct"><b id="dl"></b><input id="day" type="range" min="0" max="1" value="1" aria-label="Datum"><span class="mt" style="flex:0 0 auto">Klicka på ett lag för att se varför</span></div>
 <div id="tb"><p>Laddar tabellen …</p></div>
-<p class="mt" style="font-size:14px">Pilen jämför med slutplaceringen 2026. Orange linjer markerar kval- och nedflyttningsplats.</p></main></div>
-<style>.sec{padding-block:36px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px;margin-top:18px}.sec p{margin:0 0 12px;max-width:65ch}.sec dl{margin:0}.sec dt{font-weight:700;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:8px}.sec dd{margin:0 0 10px;color:var(--mut)}footer{background:#0f2442;color:#fff;padding-block:22px}footer p{margin:0}</style>
-<section class="w sec"><h2>Så räknas poängen</h2><div class="two"><dl id="fx"></dl><div>
+<p class="mt" style="font-size:14px">Pilen jämför med slutplaceringen 2026. Orange linjer markerar kval- och nedflyttningsplats.</p></main>
+<style>.box{border-top:1px solid var(--line)}.box:last-of-type{border-bottom:1px solid var(--line)}summary{font:700 22px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;min-height:56px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:28px;color:#ff5a1f}[open]>summary::after{content:"–"}.in{padding-bottom:24px}.in p{margin:0 0 12px;max-width:65ch}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px}.in dl{margin:0}.in dt{font-weight:700;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:8px}.in dd{margin:0 0 10px;color:var(--mut)}footer{background:#0f2442;color:#fff;padding-block:22px;margin-top:36px}footer p{margin:0}#gc i{display:inline-block;font:700 22px/1.4 "Courier New",monospace;background:#000;color:#ff9a70;width:1.1em;text-align:center;margin-right:2px;border-radius:2px}#gc span{margin-left:8px}</style>
+<div class="w" style="margin-top:24px"><details class="box"><summary>Viktigast senaste veckan</summary><div class="in"><p id="nt"></p><ul id="wk"></ul></div></details>
+<details class="box"><summary>Så räknas poängen</summary><div class="in"><div class="two"><dl id="fx"></dl><div>
 <p>Varje lag börjar på sina poäng från 2026. Varje händelse ger plus eller minus i halva steg, och summan per faktor stannar vid taket. Totalen avrundas till hela poäng.</p>
 <p>Spelare in och ut räknas först när klubben själv har bekräftat det. Tills dess står de med frågetecken och ger noll poäng.</p>
 <p>Formen räknas ut: poängen i de tio sista matcherna jämförs med lagets snitt under hela året, och 40 procent av skillnaden följer med in i 2027. Flytet jämför poängen med vad målskillnaden brukar ge, och 30 procent av skillnaden dras tillbaka. Övriga faktorer är Claudes bedömning utifrån nyheterna.</p>
 <p>Nykomlingarna ärver de lediga platserna: Norrköping får Halmstads 26 poäng och Falkenberg får Degerfors 21. Deras form kommer från Superettan, och varje poäng över 50 där ger 0,4 poäng extra. Västerås SK visade 2026 vad en sådan skjuts kan betyda.</p>
 <p>Träningsmatcher och Svenska cupen vägs efter motståndet. En storseger mot ett lag från division 2 ger noll, medan en förlust mot samma lag kostar.</p>
 <p id="cv"></p>
-<p>Ordningen följer poängen före avrundning. Vid lika går laget som låg högst 2026 före.</p></div></div></section>
-<footer><div class="w"><p>Senast uppdaterad <span id="up"></span>. En lek med tabellen, inget speltips.</p></div></footer>
+<p>Ordningen följer poängen före avrundning. Vid lika går laget som låg högst 2026 före.</p></div></div></div></details></div>
+<footer><div class="w"><p>Senast uppdaterad <span id="up"></span>. En lek med tabellen, inget speltips.</p><p id="gc" hidden style="margin-top:14px"></p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const FX={trupp:['Trupp',8,'Spelare in och ut, vägt efter hur viktiga de är.'],tranare:['Tränare',4,'Byten, förlängningar och osäkerhet.'],internt:['Harmoni eller tjafs',3,'Styrelse, sportchef och stämning i klubben.'],ekonomi:['Ekonomi',3,'Pengar som kommer in eller försvinner.'],forum:['Forumsnack',1.5,'Tonen bland supportrarna just nu.'],match:['Träningsmatcher och cupen',6,'Resultat och spel, vägt efter motståndet. Svenska cupen väger tyngst.'],europa:['Europaspel',3,'Tätare matcher sliter på truppen. Tyngst för laget med Champions League-kval.'],skador:['Långtidsskador',3,'Spelare som missar en stor del av 2027, enligt klubben.'],form:['Avslutningen 2026',3,'De tio sista omgångarna.'],fart:['Fart från Superettan',8,'Bara nykomlingar. Ju fler poäng i Superettan, desto större skjuts.'],flax:['Flyt 2026',2,'Fler eller färre poäng än målskillnaden förtjänade.']};
@@ -84,6 +75,10 @@ $('fx').innerHTML=Object.values(FX).map(f=>`<dt><span>${f[0]}</span><span>±${nu
 $('tb').addEventListener('click',e=>{const n=e.target.closest('button')?.dataset.n;if(!n)return;open.has(n)?open.delete(n):open.add(n);draw();[...$('tb').querySelectorAll('button')].find(b=>b.dataset.n===n)?.focus({preventScroll:true})});
 $('day').addEventListener('input',draw);
 fetch('data.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(j=>{D=j;const ds=[...new Set(D.events.map(e=>e.d))].sort();stops=[null,...ds];$('day').max=stops.length-1;$('day').value=stops.length-1;
-$('hl').textContent=D.headline;$('nt').textContent=D.note;$('cv').textContent=D.cover;$('up').textContent=dat(D.updated);
+$('day').hidden=stops.length<3;$('hl').textContent=D.headline;$('nt').textContent=D.note;$('cv').textContent=D.cover;$('up').textContent=dat(D.updated);
 const n=new Date(D.updated+'T12:00');n.setDate(n.getDate()-7);const from=[n.getFullYear(),n.getMonth()+1,n.getDate()].map(x=>String(x).padStart(2,'0')).join('-'),ev=D.events.filter(e=>!e.w&&(e.h||'')>=from).sort((a,b)=>Math.abs(b.p)-Math.abs(a.p)||(b.h>a.h?1:-1)).slice(0,6);$('wk').innerHTML=ev.length?ev.map(e=>li(e,1)).join(''):'<li><b class="mt">0</b><div>En lugn vecka. Inget som rör tabellen.</div></li>';draw()}).catch(()=>{$('tb').innerHTML='<p>Tabellen gick inte att ladda. Ladda om sidan.</p>'});
+// Besöksräknare: GoatCounter-koden här, tom sträng = av
+const GC='';
+if(GC&&!/claude/.test(location.hostname)){const c=document.createElement('script');c.async=true;c.src='https://gc.zgo.at/count.js';c.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.body.append(c);
+fetch(`https://${GC}.goatcounter.com/counter/TOTAL.json`).then(r=>r.json()).then(j=>{const n=String(j.count).replace(/\D/g,'').padStart(6,'0');$('gc').innerHTML=[...n].map(x=>`<i>${x}</i>`).join('')+'<span>besökare</span>';$('gc').hidden=false}).catch(()=>{})}
 }</script></body></html>
