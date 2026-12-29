@@ -8,7 +8,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
-.w{max-width:1080px;margin:auto;padding-inline:max(16px,4vw)}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
 h1,h2{line-height:1.05;margin:0;text-wrap:balance}h1,h2,.name,.r b,.pt{font-family:"Barlow Condensed","Arial Narrow",sans-serif}h2{font-size:32px;font-weight:700}
 a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid #ff5a1f;outline-offset:2px}
@@ -17,11 +17,12 @@ a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inheri
 </style></head><body>
 <style>
 header{background:#0f2442;color:#fff;position:relative;overflow:hidden}
-header svg{position:absolute;inset:0;width:100%;height:100%}
-header .w{position:relative;padding-block:26px clamp(124px,11vw,230px)}
-header p{margin:10px 0 0;max-width:52ch}header .name{font-weight:800;font-size:26px;line-height:1;margin:0 0 22px;color:#ff9a70}
-@media(max-width:700px){.goal{display:none}.ball{transform:translate(330px,-4px)}header .w{padding-bottom:110px}}
-h1{font-size:clamp(42px,7.4vw,68px);line-height:.98;font-weight:800;max-width:15ch}
+header svg{position:absolute;inset:0;width:100%;height:calc(100% + 2px)}
+header .w{position:relative;padding-block:22px clamp(92px,9vw,170px)}
+header p{margin:10px 0 0;max-width:52ch}header .name{font-weight:800;font-size:26px;line-height:1;margin:0 0 14px;color:#ff9a70}
+@media(max-width:1000px){.goal{display:none}}
+@media(max-width:700px){.ball{transform:translate(330px,-4px)}header .w{padding-bottom:110px}}
+h1{font-size:clamp(40px,5.4vw,60px);line-height:.98;font-weight:800}
 </style>
 <header><svg viewBox="0 0 1200 340" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
 <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0f2442"/><stop offset="1" stop-color="#2a5a92"/></linearGradient></defs>
@@ -39,7 +40,7 @@ h1{font-size:clamp(42px,7.4vw,68px);line-height:.98;font-weight:800;max-width:15
 .ctl{display:flex;gap:8px 20px;align-items:center;flex-wrap:wrap;padding-block:18px 10px}.ctl b{min-width:12ch}
 input[type=range]{flex:1 1 200px;height:44px;accent-color:#ff5a1f}
 .r{border-top:1px solid var(--line)}
-.r>button{display:grid;grid-template-columns:28px 40px minmax(120px,190px) minmax(0,1fr) 52px 52px;gap:8px;align-items:center;width:100%;min-height:48px;background:none;border:0;padding:4px 6px;text-align:left;cursor:pointer}
+.r>button{display:grid;grid-template-columns:28px 40px minmax(120px,180px) minmax(0,1fr) 52px 52px;gap:8px;align-items:center;width:100%;min-height:48px;background:none;border:0;padding:4px 6px;text-align:left;cursor:pointer}
 .r>button:hover,.r.o{background:var(--open)}.r b{font-size:22px;font-weight:700;line-height:1.1}.pt,.df{text-align:right}.pt{font-size:26px;font-weight:800;line-height:1}.mv{font-size:14px;font-weight:700}
 .tr{height:14px;display:flex}.tr i{display:block;transition:width .3s}.b{background:var(--bar)}.g{background:var(--up)}.l{background:repeating-linear-gradient(135deg,var(--dn) 0 3px,transparent 3px 6px)}
 .cut{border-top:3px solid #ff5a1f}
@@ -48,11 +49,13 @@ input[type=range]{flex:1 1 200px;height:44px;accent-color:#ff5a1f}
 ul{list-style:none;margin:0;padding:0}li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:8px;padding-block:5px}li small{display:block;font-size:14px;color:var(--mut)}li b{text-align:right}
 @media(max-width:640px){.r>button{grid-template-columns:22px 34px minmax(0,1fr) 46px 46px;gap:6px;padding-inline:0}.tr{grid-column:3/6;grid-row:2;height:8px;margin-bottom:6px}.dt{padding-left:0;grid-template-columns:minmax(0,1fr)}}
 </style>
-<style>.wk{padding-block:14px 26px}.wk ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 36px;margin-top:8px}.wk li{border-top:1px solid var(--line);padding-block:9px;grid-template-columns:40px minmax(0,1fr)}.wk li b{text-align:left;font-size:20px}</style>
-<section class="w wk"><h2>Viktigast senaste veckan</h2><ul id="wk"></ul></section>
-<main class="w"><div class="ctl"><b id="dl"></b><input id="day" type="range" min="0" max="1" value="1" aria-label="Datum"></div>
+<style>.wk{padding-block:14px 26px}
+@media(min-width:701px){.top{display:flex;flex-direction:column}.top main{order:-1}.top .w{width:100%}.wk{padding-top:36px}}
+@media(min-width:1040px){.top{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:44px;max-width:1240px;margin:auto;padding-inline:4vw}.top .w{padding-inline:0}.wk{padding-top:22px}}.wk ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 36px;margin-top:8px}.wk li{border-top:1px solid var(--line);padding-block:9px;grid-template-columns:40px minmax(0,1fr)}.wk li b{text-align:left;font-size:20px}</style>
+<div class="top"><section class="w wk"><h2>Viktigast senaste veckan</h2><ul id="wk"></ul></section>
+<main class="w"><div class="ctl"><b id="dl"></b><input id="day" type="range" min="0" max="1" value="1" aria-label="Datum"><span class="mt" style="flex:0 0 auto">Klicka på ett lag för att se varför</span></div>
 <div id="tb"><p>Laddar tabellen …</p></div>
-<p class="mt" style="font-size:14px">Pilen jämför med slutplaceringen 2026. Orange linjer markerar kval- och nedflyttningsplats. Klicka på ett lag för att se varför.</p></main>
+<p class="mt" style="font-size:14px">Pilen jämför med slutplaceringen 2026. Orange linjer markerar kval- och nedflyttningsplats.</p></main></div>
 <style>.sec{padding-block:36px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px;margin-top:18px}.sec p{margin:0 0 12px;max-width:65ch}.sec dl{margin:0}.sec dt{font-weight:700;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:8px}.sec dd{margin:0 0 10px;color:var(--mut)}footer{background:#0f2442;color:#fff;padding-block:22px}footer p{margin:0}</style>
 <section class="w sec"><h2>Så räknas poängen</h2><div class="two"><dl id="fx"></dl><div>
 <p>Varje lag börjar på sina poäng från 2026. Varje händelse ger plus eller minus i halva steg, och summan per faktor stannar vid taket. Totalen avrundas till hela poäng.</p>
@@ -68,7 +71,7 @@ const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#
 const FX={trupp:['Trupp',8,'Spelare in och ut, vägt efter hur viktiga de är.'],tranare:['Tränare',4,'Byten, förlängningar och osäkerhet.'],internt:['Harmoni eller tjafs',3,'Styrelse, sportchef och stämning i klubben.'],ekonomi:['Ekonomi',3,'Pengar som kommer in eller försvinner.'],forum:['Forumsnack',1.5,'Tonen bland supportrarna just nu.'],match:['Träningsmatcher och cupen',6,'Resultat och spel, vägt efter motståndet. Svenska cupen väger tyngst.'],europa:['Europaspel',3,'Tätare matcher sliter på truppen. Tyngst för laget med Champions League-kval.'],skador:['Långtidsskador',3,'Spelare som missar en stor del av 2027, enligt klubben.'],form:['Avslutningen 2026',3,'De tio sista omgångarna.'],fart:['Fart från Superettan',8,'Bara nykomlingar. Ju fler poäng i Superettan, desto större skjuts.'],flax:['Flyt 2026',2,'Fler eller färre poäng än målskillnaden förtjänade.']};
 const M=['jan','feb','mars','april','maj','juni','juli','aug','sep','okt','nov','dec'],dat=d=>+d.slice(8)+' '+M[d.slice(5,7)-1]+' '+d.slice(0,4);
 const num=n=>String(n).replace('.',','),sg=n=>n>0?'+'+num(n):n<0?'−'+num(-n):'0',cl=n=>n>0?'up':n<0?'dn':'mt',cap=(v,m)=>Math.max(-m,Math.min(m,v));
-let D,stops,open=new Set(['Västerås SK']);
+let D,stops,open=new Set();
 const form=t=>cap(Math.round((t.l10-(t.sp??t.p)/3)*.4*2)/2,3);
 const flax=t=>t.gd==null?0:cap(Math.round((41.4+.6*t.gd-t.p)*.3*2)/2,2),R=Math.round,fart=t=>t.sp?cap(Math.round((t.sp-50)*.4*2)/2,8):0;
 const calc=day=>D.teams.map((t,i)=>{const f={},ev=day?D.events.filter(e=>e.t===t.n&&e.d<=day):[];for(const k in FX)f[k]=k==='form'?(day?form(t):0):k==='flax'?(day?flax(t):0):k==='fart'?(day?fart(t):0):cap(ev.filter(e=>e.f===k).reduce((a,e)=>a+e.p,0),FX[k][1]);return{...t,i,f,ev,now:t.p+Object.values(f).reduce((a,b)=>a+b,0)}}).sort((a,b)=>b.now-a.now||a.i-b.i);
