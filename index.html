@@ -1,95 +1,106 @@
 <!DOCTYPE html>
 <html lang="sv"><head><meta charset="utf-8"><title>Sillytabellen</title>
-<meta name="claude:search" content="En levande tabell för fotbollsallsvenskan under försäsongen. Startar på förra årets poäng och flyttar lagen efter övergångar, tränare, harmoni, ekonomi, forumsnack, träningsmatcher och cupen, Europaspel, långtidsskador, form och flyt. Veckans viktigaste händelser och reglerna fälls ut under tabellen. Klicka på ett lag för att se varför, dra i datumreglaget för att se rörelsen. Snövitt, mörkblått och orange. Silly season-tabell, power ranking.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Barlow+Condensed:wght@600;700;800&display=swap">
+<meta name="claude:search" content="En levande tabell för fotbollsallsvenskan under försäsongen, i text-tv-stil. Startar på förra årets poäng och flyttar lagen efter övergångar, tränare, harmoni, ekonomi, forumsnack, träningsmatcher och cupen, Europaspel, långtidsskador, form och flyt. Svart skärm, fyra färgknappar: rykten, veckan, spela upp och om. Egen sida för varje lag. Silly season-tabell, power ranking.">
+<meta name="description" content="Allsvenskan dag för dag under silly season. Tabellen som flyttar sig fast ingen spelar.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a30);--ink:light-dark(#0f2442,#eef4fb);--mut:light-dark(#53647c,#a6b7cd);--line:light-dark(#dbe3ec,#25395a);--bar:light-dark(#0f2442,#c4d6ec);--up:light-dark(#0b6fd6,#63b0ff);--dn:light-dark(#cf3d06,#ff8450);--open:light-dark(#edf4fb,#12264a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--y:#ff0;--c:#0ff;--g:#0f0;--r:#ff6b6b;--f:clamp(22px,min(7vw,3.3svh),31px)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
-.w{max-width:1000px;margin:0 auto;padding-inline:max(16px,4vw)}
-h1,h2{line-height:1.05;margin:0;text-wrap:balance}h1,h2,.name,.r b,.pt{font-family:"Barlow Condensed","Arial Narrow",sans-serif}h2{font-size:32px;font-weight:700}
-a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inherit}
-:focus-visible{outline:3px solid #ff5a1f;outline-offset:2px}
-.up{color:var(--up)}.dn{color:var(--dn)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
-<style>
-header{background:linear-gradient(#0f2442,#234d80);color:#fff;position:relative;overflow:hidden}
-header svg{position:absolute;inset:auto 0 -2px;width:100%;height:clamp(84px,10vw,220px)}
-header .w{position:relative;padding-block:16px clamp(74px,8.6vw,170px)}
-header p{margin:10px 0 0;max-width:52ch}header .name{font-weight:800;font-size:24px;line-height:1;margin:0 0 8px;color:#ff9a70}
-@media(max-width:700px){.ball{transform:translate(330px,-4px)}header .w{padding-bottom:70px}}
-h1{font-size:clamp(32px,4.4vw,50px);line-height:.98;font-weight:800}
-</style>
-<header><svg viewBox="0 220 1200 120" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-<path d="M0 262Q300 236 620 258T1200 240V340H0Z" fill="#8fb4da"/>
-<path d="M0 296Q340 268 700 290T1200 276V340H0Z" style="fill:var(--bg)"/>
-<g class="ball">
-<ellipse cx="800" cy="298" rx="40" ry="6" fill="#a9c4e0"/><circle cx="790" cy="268" r="30" fill="#ff5a1f"/><path d="M790 238a30 30 0 0 1 0 60 42 42 0 0 0 0-60" fill="#c93c08"/><path d="M782 255l14-3 7 12-9 11-13-5z" fill="#0f2442"/></g>
-</svg>
-<div class="w"><p class="name">Sillytabellen</p><h1 id="hl">Allsvenskan, dag för dag</h1></div></header>
-<style>
-.ctl{display:flex;gap:8px 20px;align-items:center;flex-wrap:wrap;padding-block:10px 6px}.ctl b{flex:0 0 auto;min-width:15ch}#pl{width:44px;height:44px;border:0;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;cursor:pointer;flex:none}@media(max-width:640px){.ctl{gap:4px 14px}.ctl b{order:-2;flex:1 0 15ch}.sw{order:-1}}.sw{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}.sw input{position:absolute;opacity:0;width:46px;height:26px}.sw span{width:46px;height:26px;border-radius:13px;background:var(--mut);position:relative;transition:background .2s}.sw span::after{content:"";position:absolute;inset:3px auto 3px 3px;width:20px;border-radius:50%;background:#fff;transition:transform .2s}.sw input:checked+span{background:#d9480f}.sw input:checked+span::after{transform:translateX(20px)}.sw input:focus-visible+span{outline:3px solid #ff5a1f;outline-offset:2px}[hidden]{display:none!important}
-input[type=range]{flex:1 1 200px;height:44px;accent-color:#ff5a1f}
-.r{border-top:1px solid var(--line)}
-.r>button{display:grid;grid-template-columns:28px 40px minmax(120px,180px) minmax(0,1fr) 52px 52px;gap:8px;align-items:center;width:100%;min-height:48px;background:none;border:0;padding:4px 6px;text-align:left;cursor:pointer}
-.r>button:hover,.r.o{background:var(--open)}.r b{font-size:22px;font-weight:700;line-height:1.1}.pt,.df{text-align:right}.pt{font-size:26px;font-weight:800;line-height:1}.mv{font-size:14px;font-weight:700}
-.tr{height:14px;display:flex}.tr i{display:block;transition:width .3s}.b{background:var(--bar)}.g{background:var(--up)}.l{background:repeating-linear-gradient(135deg,var(--dn) 0 3px,transparent 3px 6px)}
-.cut{border-top:3px solid #ff5a1f}
-.dt{padding:4px 6px 20px 42px;display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:20px 36px}
-.dt dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-content:start}.dt dd{margin:0;text-align:right;font-weight:700}.mt{color:var(--mut)}
-ul{list-style:none;margin:0;padding:0}li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:8px;padding-block:5px}li small{display:block;font-size:14px;color:var(--mut)}li b{text-align:right}
-@media(max-width:640px){.r>button{grid-template-columns:22px 34px minmax(0,1fr) 46px 46px;gap:6px;padding-inline:0}.tr{grid-column:3/6;grid-row:2;height:8px;margin-bottom:6px}.dt{padding-left:0;grid-template-columns:minmax(0,1fr)}}
-</style>
-<main class="w"><div class="ctl" id="ct"><b id="dl"></b><button id="pl" aria-label="Spela upp vintern"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path fill="currentColor"/></svg></button><input id="day" type="range" min="0" max="1" value="1" aria-label="Dra för att se tabellen en annan dag"><label class="sw"><input id="ry" type="checkbox" role="switch"><span></span>Räkna med rykten</label></div>
-<div id="tb"><p>Laddar tabellen …</p></div>
-<p class="mt" style="font-size:14px">Klicka på ett lag för att se varför. Dra i reglaget eller tryck på spela för att följa vintern dag för dag. Pilen jämför med slutplaceringen 2026. Orange linjer markerar kval- och nedflyttningsplats.</p></main>
-<style>.box{border-top:1px solid var(--line)}.box:last-of-type{border-bottom:1px solid var(--line)}summary{font:700 22px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;min-height:56px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:28px;color:#ff5a1f}[open]>summary::after{content:"–"}.in{padding-bottom:24px}.in p{margin:0 0 12px;max-width:65ch}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px}.in dl{margin:0}.in dt{font-weight:700;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:8px}.in dd{margin:0 0 10px;color:var(--mut)}footer{background:#0f2442;color:#fff;padding-block:22px;margin-top:36px}footer p{margin:0}#gc i{display:inline-block;font:700 22px/1.4 "Courier New",monospace;background:#000;color:#ff9a70;width:1.1em;text-align:center;margin-right:2px;border-radius:2px}#gc span{margin-left:8px}</style>
-<div class="w" style="margin-top:24px"><details class="box"><summary>Viktigast senaste veckan</summary><div class="in"><p id="nt"></p><ul id="wk"></ul></div></details>
-<details class="box"><summary>Så räknas poängen</summary><div class="in"><div class="two"><dl id="fx"></dl><div>
-<p>Varje lag börjar på sina poäng från 2026. Varje händelse ger plus eller minus i halva steg, och summan per faktor stannar vid taket. Totalen avrundas till hela poäng.</p>
-<p>Värvningar och försäljningar räknas först när klubben själv har bekräftat dem. Spelare vars avtal eller lån går ut räknas bort från truppen direkt. Skriver de på nytt får laget tillbaka poängen.</p>
-<p>Obekräftade uppgifter från etablerade medier är rykten. De ger noll poäng, om du inte slår på ”Räkna med rykten”. Då väger de ungefär hälften av vad en bekräftad nyhet hade gjort, eller mer om det mesta talar för dem.</p>
-<p>Formen räknas ut: poängen i de tio sista matcherna jämförs med lagets snitt under hela året, och 40 procent av skillnaden följer med in i 2027. Flytet jämför poängen med vad målskillnaden brukar ge, och 30 procent av skillnaden dras tillbaka. Övriga faktorer är Claudes bedömning utifrån nyheterna.</p>
-<p>Nykomlingarna ärver de lediga platserna: Norrköping får Halmstads 26 poäng och Falkenberg får Degerfors 21. Deras form kommer från Superettan, och varje poäng över 50 där ger 0,4 poäng extra. Västerås SK visade 2026 vad en sådan skjuts kan betyda.</p>
-<p>Träningsmatcher och Svenska cupen vägs efter motståndet. En storseger mot ett lag från division 2 ger noll, medan en förlust mot samma lag kostar.</p>
-<p id="cv"></p>
-<p>Ordningen följer poängen före avrundning. Vid lika går laget som låg högst 2026 före.</p>
-<p>Tidslinjen börjar när serien var slut. Händelser före den 29 december ligger på dagen de hände, och det som saknar datum, liksom utgående avtal, räknas från start.</p></div></div></div></details></div>
-<footer><div class="w"><p>Senast uppdaterad <span id="up"></span>. En lek med tabellen, inget speltips.</p><p id="gc" hidden style="margin-top:14px"></p></div></footer>
+html{scrollbar-gutter:stable}
+body{margin:0;background:#000;color:#fff;font:var(--f)/1.15 VT323,"Courier New",monospace;overflow-x:clip;font-variant-ligatures:none}
+.w{max-width:calc(var(--f)*21);margin:0 auto;padding-inline:16px}
+h1,h2,p,ul,dl,dd{margin:0;padding:0;font-weight:400}ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+a{color:var(--c);text-underline-offset:3px}
+:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.y{color:var(--y)}.c{color:var(--c)}.up{color:var(--g)}.dn{color:var(--r)}.mt{color:#bbb}[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;gap:1ch;padding-block:8px 6px}
+h1{background:#00f;padding:9px 12px}h1 svg{display:block;width:100%}
+h2{font-size:1.5em;line-height:1;color:var(--y);text-wrap:balance}h3{margin:1em 0 .2em;font-weight:400;font-size:1em;color:var(--y)}
+#hl{padding-block:8px 4px;color:var(--c)}
+.r{display:grid;grid-template-columns:2ch 3ch minmax(0,1fr) 3ch 4ch;gap:0 1ch;align-items:center;width:100%;min-height:max(1.18em,32px);white-space:nowrap}
+.r>:nth-child(1),.r>:nth-child(4),.r>:nth-child(5){text-align:right}.r:nth-child(even) .n{color:var(--c)}
+.r:hover,.r.ny{background:#00f}.r:hover .dn,.r:hover .up,.r.ny .dn,.r.ny .up{color:#fff}
+.r svg{width:.4em;height:.4em;margin-right:.25ch;vertical-align:.08em}
+.cut{border-top:2px dashed var(--r)}
+main{padding-bottom:20px}.s{font-size:max(.82em,20px);line-height:1.2}
+.pg{padding-top:14px}.pg p{margin-bottom:.7em}.fact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 2ch}.fact dd{text-align:right}
+.ev li{display:grid;grid-template-columns:4ch minmax(0,1fr);gap:1ch;padding-block:.3em}.ev b{font-weight:400;text-align:right}.ev small{display:block;font-size:max(.8em,20px);color:#bbb}
+.back{min-height:44px;color:var(--c);text-decoration:underline;text-underline-offset:3px}
+.fx dt{display:flex;justify-content:space-between;color:var(--c)}.fx dd{margin-bottom:.4em}
+nav{position:sticky;bottom:0;background:#000;padding-block:4px max(10px,env(safe-area-inset-bottom))}
+.day{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2ch;align-items:center}
+.k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.k button{min-height:46px;color:#000;text-align:center;font-size:clamp(19px,.85em,26px);line-height:1}.k button:hover{background:#fff!important}.k button:focus-visible{outline-color:#00f;box-shadow:0 0 0 3px #fff}
+#ry{background:var(--r)}#ve{background:var(--g)}#pl{background:var(--y)}#om{background:var(--c)}
+#ry[aria-pressed=true]{background:#000;color:var(--r);box-shadow:inset 0 0 0 3px var(--r)}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:linear-gradient(#00f,#00f) center/100% 10px no-repeat;cursor:pointer}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:30px;background:var(--y);border:0;border-radius:0}input::-moz-range-thumb{width:18px;height:30px;background:var(--y);border:0;border-radius:0}
+#gc i{display:inline-block;font-style:normal;background:#00f;color:var(--y);width:1.6ch;text-align:center;margin-right:3px}#gc span{margin-left:1ch}
+</style></head><body><div class="w">
+<div class="top"><span id="no">100</span><span id="cl"></span></div>
+<h1><svg viewBox="0 0 71 7" shape-rendering="crispEdges" role="img" aria-label="Sillytabellen"><path fill="#ff0" d="M1 1h3v1h-3zM0 2h1v1h-1zM1 3h2v1h-2zM3 4h1v1h-1zM0 5h3v1h-3zM5 1h2v1h-2zM5 2h2v1h-2zM5 3h2v1h-2zM5 4h2v1h-2zM5 5h2v1h-2zM8 1h1v1h-1zM8 2h1v1h-1zM8 3h1v1h-1zM8 4h1v1h-1zM8 5h4v1h-4zM13 1h1v1h-1zM13 2h1v1h-1zM13 3h1v1h-1zM13 4h1v1h-1zM13 5h4v1h-4zM18 1h1v1h-1zM21 1h1v1h-1zM18 2h1v1h-1zM21 2h1v1h-1zM19 3h2v1h-2zM19 4h2v1h-2zM19 5h2v1h-2zM23 1h4v1h-4zM24 2h2v1h-2zM24 3h2v1h-2zM24 4h2v1h-2zM24 5h2v1h-2zM29 1h2v1h-2zM28 2h1v1h-1zM31 2h1v1h-1zM28 3h4v1h-4zM28 4h1v1h-1zM31 4h1v1h-1zM28 5h1v1h-1zM31 5h1v1h-1zM33 1h3v1h-3zM33 2h1v1h-1zM36 2h1v1h-1zM33 3h3v1h-3zM33 4h1v1h-1zM36 4h1v1h-1zM33 5h3v1h-3zM38 1h4v1h-4zM38 2h1v1h-1zM38 3h3v1h-3zM38 4h1v1h-1zM38 5h4v1h-4zM43 1h1v1h-1zM43 2h1v1h-1zM43 3h1v1h-1zM43 4h1v1h-1zM43 5h4v1h-4zM48 1h1v1h-1zM48 2h1v1h-1zM48 3h1v1h-1zM48 4h1v1h-1zM48 5h4v1h-4zM53 1h4v1h-4zM53 2h1v1h-1zM53 3h3v1h-3zM53 4h1v1h-1zM53 5h4v1h-4zM58 1h1v1h-1zM61 1h1v1h-1zM58 2h2v1h-2zM61 2h1v1h-1zM58 3h4v1h-4zM58 4h1v1h-1zM60 4h2v1h-2zM58 5h1v1h-1zM61 5h1v1h-1z"/><path fill="#ff8a3d" d="M66 0h3v1h-3zM65 1h5v1h-5zM64 2h3v1h-3zM68 2h3v1h-3zM64 3h2v1h-2zM69 3h2v1h-2zM64 4h2v1h-2zM69 4h2v1h-2zM65 5h5v1h-5zM66 6h3v1h-3z"/></svg></h1>
+<main id="m" aria-live="off"><p style="padding-top:14px">Laddar tabellen ...</p></main>
+<nav aria-label="Snabbval"><div class="day" id="dy"><span id="dl" class="y"></span><input id="day" type="range" min="0" max="1" value="1" aria-label="Dra för att se tabellen en annan dag"></div>
+<div class="k"><button id="ry" aria-pressed="false">Rykten</button><button id="ve">Veckan</button><button id="pl">Spela</button><button id="om">Om</button></div></nav>
+<footer class="s mt" style="padding-block:14px 24px"><p>Senast uppdaterad <span id="up"></span>. En lek med tabellen, inget speltips.</p><p id="gc" hidden style="margin-top:10px"></p></footer></div>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const FX={trupp:['Trupp',8,'Spelare in och ut, vägt efter hur viktiga de är.'],tranare:['Tränare',4,'Byten, förlängningar och osäkerhet.'],internt:['Harmoni eller tjafs',3,'Styrelse, sportchef och stämning i klubben.'],ekonomi:['Ekonomi',3,'Pengar som kommer in eller försvinner.'],forum:['Forumsnack',1.5,'Tonen bland supportrarna just nu.'],match:['Träningsmatcher och cupen',6,'Resultat och spel, vägt efter motståndet. Svenska cupen väger tyngst.'],europa:['Europaspel',3,'Tätare matcher sliter på truppen. Tyngst för laget med Champions League-kval.'],skador:['Långtidsskador',3,'Spelare som missar en stor del av 2027, enligt klubben.'],form:['Avslutningen 2026',3,'De tio sista omgångarna.'],fart:['Fart från Superettan',8,'Bara nykomlingar. Ju fler poäng i Superettan, desto större skjuts.'],flax:['Flyt 2026',2,'Fler eller färre poäng än målskillnaden förtjänade.']};
 const M=['jan','feb','mars','april','maj','juni','juli','aug','sep','okt','nov','dec'],dat=d=>+d.slice(8)+' '+M[d.slice(5,7)-1]+' '+d.slice(0,4);
 const num=n=>String(n).replace('.',','),sg=n=>n>0?'+'+num(n):n<0?'−'+num(-n):'0',cl=n=>n>0?'up':n<0?'dn':'mt',cap=(v,m)=>Math.max(-m,Math.min(m,v));
-let D,stops,open=new Set();
+let D,stops,rykt=false;try{rykt=localStorage.rykten==='1'}catch{}
+const iso=q=>[q.getFullYear(),q.getMonth()+1,q.getDate()].map(x=>String(x).padStart(2,'0')).join('-');
 const form=t=>cap(Math.round((t.l10-(t.sp??t.p)/3)*.4*2)/2,3);
 const flax=t=>t.gd==null?0:cap(Math.round((41.4+.6*t.gd-t.p)*.3*2)/2,2),R=Math.round,fart=t=>t.sp?cap(Math.round((t.sp-50)*.4*2)/2,8):0;
-const val=e=>e.w?($('ry').checked?e.q||0:0):e.p;
+const val=e=>e.w?(rykt?e.q||0:0):e.p;
 // Tidslinje: händelser från startdagen läggs på dagen de hände, senare på dagen de fördes in. z = dagen ett rykte upphörde.
 const S0='2026-11-30',eff=e=>e.d>'2026-12-29'?e.d:e.h>S0?e.h:S0;
 const calc=day=>D.teams.map((t,i)=>{const f={},ev=day?D.events.filter(e=>e.t===t.n&&eff(e)<=day&&!(e.z<=day)):[];for(const k in FX)f[k]=k==='form'?(day?form(t):0):k==='flax'?(day?flax(t):0):k==='fart'?(day?fart(t):0):cap(ev.filter(e=>e.f===k).reduce((a,e)=>a+val(e),0),FX[k][1]);return{...t,i,f,ev,now:t.p+Object.values(f).reduce((a,b)=>a+b,0)}}).sort((a,b)=>b.now-a.now||a.i-b.i);
-const li=(e,t)=>{const u=/^https:\/\//.test(e.u)?`<a href="${esc(e.u)}">${esc(e.s)}</a>`:esc(e.s);return`<li${e.w&&!$('ry').checked?' class="mt"':''}><b class="${cl(val(e))}">${e.w&&!$('ry').checked?'?':sg(val(e))}</b><div>${t?`<strong>${esc(e.t)}.</strong> `:''}${esc(e.x)}<small>${e.k?'Avtalet går ut, inget nytt påskrivet. ':''}${e.w?($('ry').checked?'Rykte, inte bekräftat. ':'Rykte, räknas inte. '):(FX[e.f]?.[0]||'')+(t&&e.h?', '+dat(e.h).slice(0,-5):'')+', '}${u}${e.b?', bekräftat av klubben':''}</small></div></li>`};
-function draw(){const day=stops[+$('day').value],T=calc(day),mx=Math.max(70,...T.map(t=>t.now));
-$('dl').textContent=day?dat(day):'Sluttabell 2026';
-const old={};for(const b of $('tb').querySelectorAll('[data-n]'))old[b.dataset.n]=b.getBoundingClientRect().top;
-$('tb').innerHTML=T.map((t,r)=>{const m=t.i-r,d=R(t.now)-t.p,o=open.has(t.n),w=x=>x/mx*100+'%';
-return`<div class="r${o?' o':''}${r===13||r===14?' cut':''}"><button aria-expanded="${o}" data-n="${esc(t.n)}"><span>${r+1}</span><span class="mv ${cl(m)}">${m>0?'▲'+m:m<0?'▼'+-m:'–'}</span><b>${esc(t.n)}</b><span class="tr"><i class="b" style="width:${w(Math.min(t.p,t.now))}"></i><i class="${d>0?'g':'l'}" style="width:${w(Math.abs(d))}"></i></span><span class="pt">${R(t.now)}</span><span class="df ${cl(d)}">${sg(d)}</span></button>${o?`<div class="dt"><dl><dt class="mt">Start</dt><dd>${t.p}</dd>${Object.keys(FX).map(k=>`<dt>${FX[k][0]}</dt><dd class="${cl(t.f[k])}">${sg(t.f[k])}</dd>`).join('')}<dt class="mt">Före avrundning</dt><dd class="mt">${num(t.now)}</dd></dl><ul>${t.ev.sort((a,b)=>(a.w||0)-(b.w||0)||(eff(b)<eff(a)?-1:eff(b)>eff(a)?1:0)).map(e=>li(e)).join('')}<li><b class="${cl(form(t))}">${sg(form(t))}</b><div>${t.l10} poäng på de tio sista matcherna${t.sp?' i Superettan':''}.<small>Avslutningen 2026</small></div></li>${t.sp?`<li><b class="${cl(fart(t))}">${sg(fart(t))}</b><div>${t.sp} poäng i Superettan 2026.<small>Fart från Superettan</small></div></li>`:''}${t.gd==null?'':`<li><b class="${cl(flax(t))}">${sg(flax(t))}</b><div>${t.p} poäng 2026. Målskillnaden ${sg(t.gd)} brukar ge ungefär ${R(41.4+.6*t.gd)}.<small>Flyt 2026</small></div></li>`}</ul></div>`:''}</div>`}).join('');
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches)for(const b of $('tb').querySelectorAll('[data-n]')){const y=old[b.dataset.n]-b.getBoundingClientRect().top;if(y&&Math.abs(y)<900&&!open.size)b.animate([{transform:`translateY(${y}px)`},{transform:'none'}],{duration:380,easing:'ease-out'})}}
-function week(){const n=new Date(D.updated+'T12:00');n.setDate(n.getDate()-7);const from=[n.getFullYear(),n.getMonth()+1,n.getDate()].map(x=>String(x).padStart(2,'0')).join('-'),ev=D.events.filter(e=>!e.z&&(!e.w||$('ry').checked)&&(e.h||'')>=from).sort((a,b)=>Math.abs(val(b))-Math.abs(val(a))||(b.h>a.h?1:-1)).slice(0,6);$('wk').innerHTML=ev.length?ev.map(e=>li(e,1)).join(''):'<li><b class="mt">0</b><div>En lugn vecka. Inget som rör tabellen.</div></li>';}
-$('fx').innerHTML=Object.values(FX).map(f=>`<dt><span>${f[0]}</span><span>±${num(f[1])}</span></dt><dd>${f[2]}</dd>`).join('');
-$('tb').addEventListener('click',e=>{const n=e.target.closest('button')?.dataset.n;if(!n)return;open.has(n)?open.delete(n):open.add(n);draw();[...$('tb').querySelectorAll('button')].find(b=>b.dataset.n===n)?.focus({preventScroll:true})});
-const ic=p=>$('pl').querySelector('path').setAttribute('d',p?'M4 3h4v14H4zM12 3h4v14h-4z':'M5 3l12 7-12 7z');let tm=0;ic(0);
-const stop=()=>{clearInterval(tm);tm=0;ic(0)};
-$('pl').addEventListener('click',()=>{if(tm)return stop();if(!D)return;const d=$('day');if(+d.value>=+d.max){d.value=0;draw()}ic(1);tm=setInterval(()=>{d.value=+d.value+1;draw();if(+d.value>=+d.max)stop()},450)});
-$('day').addEventListener('input',()=>{stop();draw()});
-try{$('ry').checked=localStorage.rykten==='1'}catch{}
-$('ry').addEventListener('change',()=>{try{localStorage.rykten=$('ry').checked?1:0}catch{}if(D){draw();week()}});
-fetch('data.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(j=>{D=j;stops=[null];for(let q=new Date(S0+'T12:00');;q.setDate(q.getDate()+1)){const k=[q.getFullYear(),q.getMonth()+1,q.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(k>D.updated)break;stops.push(k)}$('day').max=stops.length-1;$('day').value=stops.length-1;
-$('hl').textContent=D.headline;$('nt').textContent=D.note;$('cv').textContent=D.cover;$('up').textContent=dat(D.updated);
-draw();week()}).catch(()=>{$('tb').innerHTML='<p>Tabellen gick inte att ladda. Ladda om sidan.</p>'});
+
+const pil=m=>m?`<svg viewBox="0 0 5 5" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="${m>0?'M2 0h1v2h1v1h1v2H0V3h1V2h1z':'M0 0h5v2H4v1H3v2H2V3H1V2H0z'}"/></svg>${Math.abs(m)}`:'-';
+const li=(e,t)=>{const u=/^https:\/\//.test(e.u)?`<a href="${esc(e.u)}">${esc(e.s)}</a>`:esc(e.s),av=e.w&&!rykt;return`<li><b class="${cl(val(e))}">${av?'?':sg(val(e))}</b><div>${t?`<span class="y">${esc(e.t)}.</span> `:''}${esc(e.x)}<small>${e.k?'Avtalet går ut, inget nytt påskrivet. ':''}${e.w?(av?'Rykte, räknas inte. ':'Rykte, inte bekräftat. '):(FX[e.f]?.[0]||'')+(t&&e.h?', '+dat(e.h).slice(0,-5):'')+', '}${u}${e.b?', bekräftat av klubben':''}</small></div></li>`};
+// Sidor: 100 tabellen, 101-116 lagen i 2026 års ordning, 200 veckan, 300 om
+let sida=100,forra='',tm=0;
+const dag=()=>stops[+$('day').value],bak='<button class="back" data-p="100">Till tabellen</button>';
+const tabell=()=>{const T=calc(dag()),nu=T.map(t=>t.n),gl=forra?forra.split('|'):nu;forra=nu.join('|');
+return`<p id="hl">${esc(D.headline)}</p>${T.map((t,r)=>{const m=t.i-r,d=R(t.now)-t.p;return`<button class="r${r===13||r===14?' cut':''}${tm&&gl.indexOf(t.n)>r?' ny':''}" data-p="${101+t.i}"><span>${r+1}</span><span class="${cl(m)}" aria-label="${m>0?'upp '+m:m<0?'ner '+-m:'oförändrad'}">${pil(m)}</span><span class="n">${esc(t.n)}</span><span class="y">${R(t.now)}</span><span class="${cl(d)}">${sg(d)}</span></button>`}).join('')}<p class="s mt" style="padding-top:10px">Tryck på ett lag för att se varför. ${rykt?'<span class="dn">Rykten räknas med.</span>':''}</p>`};
+const lag=i=>{const T=calc(dag()),r=T.findIndex(t=>t.i===i),t=T[r],d=R(t.now)-t.p;
+const f=Object.keys(FX).filter(k=>t.f[k]);
+return`<div class="pg"><h2>${esc(t.n)}</h2><p>Plats ${r+1} med <span class="y">${R(t.now)} poäng</span>. ${t.sp?'Nykomling från Superettan.':`Slutade på plats ${i+1} 2026.`}</p><dl class="fact"><dt>Start</dt><dd class="y">${t.p}</dd>${f.map(k=>`<dt>${FX[k][0]}</dt><dd class="${cl(t.f[k])}">${sg(t.f[k])}</dd>`).join('')}<dt>Före avrundning</dt><dd class="y">${num(t.now)}</dd></dl><h3>Därför</h3><ul class="ev s">${t.ev.sort((a,b)=>(a.w||0)-(b.w||0)||(eff(b)<eff(a)?-1:eff(b)>eff(a)?1:0)).map(e=>li(e)).join('')}<li><b class="${cl(form(t))}">${sg(form(t))}</b><div>${t.l10} poäng på de tio sista matcherna${t.sp?' i Superettan':''}.<small>Avslutningen 2026</small></div></li>${t.sp?`<li><b class="${cl(fart(t))}">${sg(fart(t))}</b><div>${t.sp} poäng i Superettan 2026.<small>Fart från Superettan</small></div></li>`:''}${t.gd==null?'':`<li><b class="${cl(flax(t))}">${sg(flax(t))}</b><div>${t.p} poäng 2026. Målskillnaden ${sg(t.gd)} brukar ge ungefär ${R(41.4+.6*t.gd)}.<small>Flyt 2026</small></div></li>`}</ul>${bak}</div>`};
+const vecka=()=>{const n=new Date(D.updated+'T12:00');n.setDate(n.getDate()-7);const from=iso(n),ev=D.events.filter(e=>!e.z&&(!e.w||rykt)&&(e.h||'')>=from).sort((a,b)=>Math.abs(val(b))-Math.abs(val(a))||(b.h>a.h?1:-1)).slice(0,6);
+return`<div class="pg"><h2>Veckan som gick</h2><p>${esc(D.note)}</p><ul class="ev s">${ev.length?ev.map(e=>li(e,1)).join(''):'<li><b>0</b><div>En lugn vecka. Inget som rör tabellen.</div></li>'}</ul>${bak}</div>`};
+const om=()=>`<div class="pg"><h2>Om Sillytabellen</h2>
+<p>Allsvenskan fortsätter fast ingen spelar. Varje morgon läses nyheterna om de 16 lagen, och tabellen flyttar sig efter vad som har hänt: värvningar, tränarbyten, tjafs, pengar och träningsmatcher.</p>
+<p>Det är en lek. Vikterna är bedömda av AI:n Claude och går utmärkt att bråka om.</p>
+<h3>Så hittar du</h3><p class="s"><span class="dn">Rykten</span> räknar med det som ännu inte är klart. <span class="up">Veckan</span> visar vad som har rört tabellen mest. <span class="y">Spela</span> kör vintern dag för dag, eller dra i reglaget själv. Pilen jämför med slutplaceringen 2026. Streckade linjer markerar kval och nedflyttning. Har du tangentbord kan du slå sidnumret, till exempel 101.</p>
+<h3>Så räknas poängen</h3><div class="s">
+<p>Varje lag börjar på sina poäng från 2026. Varje händelse ger plus eller minus i halva steg, och summan per faktor stannar vid taket. Totalen avrundas till hela poäng.</p>
+<dl class="fx">${Object.values(FX).map(f=>`<dt><span>${f[0]}</span><span>±${num(f[1])}</span></dt><dd>${f[2]}</dd>`).join('')}</dl></div>
+<h3>Klart eller rykte</h3><div class="s"><p>Värvningar och försäljningar räknas först när klubben själv har bekräftat dem. Spelare vars avtal eller lån går ut räknas bort från truppen direkt. Skriver de på nytt får laget tillbaka poängen.</p>
+<p>Obekräftade uppgifter från etablerade medier är rykten. De ger noll poäng, om du inte slår på Rykten. Då väger de ungefär hälften av vad en bekräftad nyhet hade gjort, eller mer om det mesta talar för dem.</p></div>
+<h3>Det finstilta</h3><div class="s"><p>Formen räknas ut: poängen i de tio sista matcherna jämförs med lagets snitt under hela året, och 40 procent av skillnaden följer med in i 2027. Flytet jämför poängen med vad målskillnaden brukar ge, och 30 procent av skillnaden dras tillbaka.</p>
+<p>Nykomlingarna ärver de lediga platserna: Norrköping får Halmstads 26 poäng och Falkenberg får Degerfors 21. Deras form kommer från Superettan, och varje poäng över 50 där ger 0,4 poäng extra. Västerås SK visade 2026 vad en sådan skjuts kan betyda.</p>
+<p>Träningsmatcher och Svenska cupen vägs efter motståndet. En storseger mot ett lag från division 2 ger noll, medan en förlust mot samma lag kostar.</p>
+<p>Ordningen följer poängen före avrundning. Vid lika går laget som låg högst 2026 före. Händelser före den 29 december ligger på dagen de hände, och det som saknar datum räknas från start.</p>
+<p>${esc(D.cover)}</p></div>${bak}</div>`;
+function rita(){const s=sida;$('no').textContent=s;$('m').innerHTML=s===200?vecka():s===300?om():s>100&&s<117?lag(s-101):tabell();
+$('dl').textContent=dag()?dat(dag()).slice(0,-5):'Slut 2026';$('dy').hidden=s>=200;
+$('ry').textContent=rykt?'Rykten på':'Rykten';$('ry').setAttribute('aria-pressed',rykt);$('ve').textContent=s===200?'Tabellen':'Veckan';$('om').textContent=s===300?'Tabellen':'Om';$('pl').textContent=tm?'Stopp':'Spela'}
+const giltig=p=>p===100||p===200||p===300||p>100&&p<=100+D.teams.length;
+function ga(p,tyst){if(!giltig(p))return;const fr=sida;if(p!==100)stopp();sida=p;rita();if(!tyst&&p!==fr)try{history.pushState(null,'',p===100?location.pathname+location.search:'#'+p)}catch{}
+if(p!==fr){scrollTo(0,0);if(p===100)document.querySelector(`[data-p="${fr}"]`)?.focus({preventScroll:true});else{const h=$('m').querySelector('h2');h.tabIndex=-1;h.style.outline='none';h.focus({preventScroll:true})}}}
+const stopp=()=>{clearInterval(tm);tm=0;$('pl').textContent='Spela'};
+$('m').addEventListener('click',e=>{const p=e.target.closest('[data-p]')?.dataset.p;if(p)ga(+p)});
+$('ve').onclick=()=>D&&ga(sida===200?100:200);$('om').onclick=()=>D&&ga(sida===300?100:300);
+$('ry').onclick=()=>{rykt=!rykt;try{localStorage.rykten=rykt?1:0}catch{}if(D)rita()};
+$('pl').onclick=()=>{if(!D)return;if(tm){stopp();return rita()}ga(100);const d=$('day');if(+d.value>=+d.max)d.value=0;forra='';tm=setInterval(()=>{d.value=+d.value+1;if(+d.value>=+d.max)stopp();rita()},550);rita()};
+$('day').addEventListener('input',()=>{stopp();if(D)rita()});
+addEventListener('popstate',()=>D&&ga(+location.hash.slice(1)||100,1));
+let sl='';addEventListener('keydown',e=>{if(!D||e.ctrlKey||e.metaKey||e.altKey||!/^\d$/.test(e.key))return;sl+=e.key;$('no').textContent=sl.padEnd(3,'-');if(sl.length===3){const p=+sl;sl='';giltig(p)?ga(p):$('no').textContent=sida}});
+const klocka=()=>{const n=new Date;$('cl').textContent=n.toLocaleDateString('sv-SE',{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'')+' '+n.toTimeString().slice(0,5)};klocka();setInterval(klocka,5000);
+fetch('data.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(j=>{D=j;stops=[null];for(let q=new Date(S0+'T12:00');iso(q)<=D.updated;q.setDate(q.getDate()+1))stops.push(iso(q));$('day').max=stops.length-1;$('day').value=stops.length-1;$('up').textContent=dat(D.updated);const h=+location.hash.slice(1);if(h)ga(h,1);rita()}).catch(()=>{$('m').innerHTML='<p style="padding-top:14px">Tabellen gick inte att ladda. Ladda om sidan.</p>'});
 // Besöksräknare: GoatCounter-koden här, tom sträng = av
 const GC='sillytabellen';
 if(GC&&!/claude/.test(location.hostname)){const c=document.createElement('script');c.async=true;c.src='https://gc.zgo.at/count.js';c.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.body.append(c);
