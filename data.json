@@ -1,8 +1,8 @@
 {
-"updated":"2026-12-29",
-"headline":"Hammarby drar ifrån mästarna",
-"note":"AIK och Sirius tappar mest. AIK står utan tränare, och mästarna byter chef för herrlaget och får ett slitsamt Champions League-kval. Räknar man med ryktena om Engelmark faller Sirius ännu mer.",
-"cover":"Forumsnacket är hittills bara bedömt för Malmö FF. Inga träningsmatcher eller cupmatcher är inräknade än. Långtidsskador är hittills bara bedömda för Malmö FF. Utgående avtal är kontrollerade för alla lag den 29 december.",
+"updated":"2026-12-30",
+"headline":"Hammarby tappar skyttekungen Abraham",
+"note":"Hammarby säljer Paulos Abraham till Frosinone men behåller ledningen före Sirius. Räknar man med ryktena lyfter AIK, där Jimmy Thelin uppges vara nära tränarjobbet.",
+"cover":"Forumsnacket är hittills bara bedömt för Malmö FF. Inga träningsmatcher eller cupmatcher är inräknade än. Långtidsskador är hittills bara bedömda för Malmö FF. Utgående avtal är kontrollerade för alla lag den 30 december.",
 "teams":[
 {"n": "IK Sirius", "p": 64, "l10": 19, "gd": 25},
 {"n": "Hammarby IF", "p": 61, "l10": 24, "gd": 38},
@@ -111,6 +111,12 @@
 {"d": "2026-12-29", "t": "Djurgårdens IF", "f": "europa", "p": -1.5, "x": "Conference League-kval i sommar, efter ett 2026 utan Europaspel.", "s": "Hurbra, Europaplatser", "u": "https://hurbra.se/europaplatser-allsvenskan-2026/"},
 {"d": "2026-12-29", "t": "Hammarby IF", "f": "europa", "p": -1, "x": "Conference League-kval i sommar. Mindre avdrag, eftersom Hammarby hade Europaspel även 2026.", "s": "Hurbra, Europaplatser", "u": "https://hurbra.se/europaplatser-allsvenskan-2026/"},
 {"d": "2026-12-29", "t": "Malmö FF", "f": "skador", "p": -1, "x": "Oscar Sjöstrand har en korsbandsskada och siktar på comeback kring sommaruppehållet.", "s": "Bollsvenskan", "u": "https://bollsvenskan.se/mffs-oscar-sjostrand-om-korsbandsskadan-siktar-pa-comeback-kring-allsvenska-uppehallet-2027/"},
-{"d": "2026-12-29", "t": "Malmö FF", "f": "skador", "p": 0.5, "x": "Pontus Jansson är på väg tillbaka och var med i delar av lagträningen i november.", "s": "mff.se", "u": "https://www.mff.se/nyheter/veckans-skadeuppdatering-2026-11-20/", "h": "2026-11-20", "b": 1}
+{"d": "2026-12-29", "t": "Malmö FF", "f": "skador", "p": 0.5, "x": "Pontus Jansson är på väg tillbaka och var med i delar av lagträningen i november.", "s": "mff.se", "u": "https://www.mff.se/nyheter/veckans-skadeuppdatering-2026-11-20/", "h": "2026-11-20", "b": 1},
+{"d": "2026-12-30", "t": "Hammarby IF", "f": "trupp", "p": -3, "x": "Skyttekungen Paulos Abraham, 18 mål 2026, säljs till Frosinone i Serie A.", "s": "hammarbyfotboll.se", "u": "https://www.hammarbyfotboll.se/nyheter/paulos-lamnar-for-frosinone", "h": "2026-12-29", "b": 1},
+{"d": "2026-12-30", "t": "Hammarby IF", "f": "ekonomi", "p": 0.5, "x": "Försäljningen av Paulos Abraham uppges ge 45 mkr.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/transfers/klara-overgangar/allsvenskan", "h": "2026-12-29"},
+{"d": "2026-12-30", "t": "Hammarby IF", "f": "trupp", "p": 0, "x": "Försvararen Matej Tuka i Nordsjælland uppges vara nära Hammarby, enligt Sportbladet.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/uppgifter-matej-tuka-ser-ut-att-ga-till-hammarby-if/225835", "h": "2026-12-27", "w": 1, "q": 0.5},
+{"d": "2026-12-30", "t": "AIK", "f": "tranare", "p": 0, "x": "Jimmy Thelin uppges vara nära att ta över som tränare, enligt både Expressen och Sportbladet.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/bloggar/sillybloggen/uppgifter-aik-har-erbjudit-thelin-kontrakt", "h": "2026-12-20", "w": 1, "q": 2.5},
+{"d": "2026-12-30", "t": "Örgryte IS", "f": "trupp", "p": 0, "x": "Örgryte uppges ha erbjudit Mikkel Rygaard kontrakt, enligt Expressen. Han har inte bestämt sig.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/uppgifter-orgryte-ser-ut-att-ga-till-mikkel-rygaard/225862", "h": "2026-12-28", "w": 1, "q": 1},
+{"d": "2026-12-30", "t": "Falkenbergs FF", "f": "trupp", "p": 0, "x": "Mittbacken Mikkel Kannegaard i Hobro uppges vara mycket nära Falkenberg.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/uppgifter-mikkel-kannegaard-valdigt-nara-falkenbergs-ff/225889", "h": "2026-12-29", "w": 1, "q": 0.5}
 ]
 }
