@@ -1,8 +1,8 @@
 {
-"updated":"2026-12-30",
-"headline":"Hammarby tappar skyttekungen Abraham",
-"note":"Hammarby säljer Paulos Abraham till Frosinone men behåller ledningen före Sirius. Räknar man med ryktena lyfter AIK, där Jimmy Thelin uppges vara nära tränarjobbet.",
-"cover":"Forumsnacket är hittills bara bedömt för Malmö FF. Inga träningsmatcher eller cupmatcher är inräknade än. Långtidsskador är hittills bara bedömda för Malmö FF. Utgående avtal är kontrollerade för alla lag den 30 december.",
+"updated":"2026-12-31",
+"headline":"Falkenberg får in ny mittback",
+"note":"Falkenberg värvar Mikkel Kannegaard från Hobro men ligger kvar sist, och IFK Göteborg behåller Arbnor Mucolli. Hammarby leder före Sirius. Räknar man med ryktena lyfter AIK, där Jimmy Thelin uppges vara nära tränarjobbet.",
+"cover":"Forumsnacket är hittills bara bedömt för Malmö FF. Inga träningsmatcher eller cupmatcher är inräknade än. Långtidsskador är hittills bara bedömda för Malmö FF. Utgående avtal är kontrollerade för alla lag den 31 december.",
 "teams":[
 {"n": "IK Sirius", "p": 64, "l10": 19, "gd": 25},
 {"n": "Hammarby IF", "p": 61, "l10": 24, "gd": 38},
@@ -117,6 +117,9 @@
 {"d": "2026-12-30", "t": "Hammarby IF", "f": "trupp", "p": 0, "x": "Försvararen Matej Tuka i Nordsjælland uppges vara nära Hammarby, enligt Sportbladet.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/uppgifter-matej-tuka-ser-ut-att-ga-till-hammarby-if/225835", "h": "2026-12-27", "w": 1, "q": 0.5},
 {"d": "2026-12-30", "t": "AIK", "f": "tranare", "p": 0, "x": "Jimmy Thelin uppges vara nära att ta över som tränare, enligt både Expressen och Sportbladet.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/bloggar/sillybloggen/uppgifter-aik-har-erbjudit-thelin-kontrakt", "h": "2026-12-20", "w": 1, "q": 2.5},
 {"d": "2026-12-30", "t": "Örgryte IS", "f": "trupp", "p": 0, "x": "Örgryte uppges ha erbjudit Mikkel Rygaard kontrakt, enligt Expressen. Han har inte bestämt sig.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/uppgifter-orgryte-ser-ut-att-ga-till-mikkel-rygaard/225862", "h": "2026-12-28", "w": 1, "q": 1},
-{"d": "2026-12-30", "t": "Falkenbergs FF", "f": "trupp", "p": 0, "x": "Mittbacken Mikkel Kannegaard i Hobro uppges vara mycket nära Falkenberg.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/uppgifter-mikkel-kannegaard-valdigt-nara-falkenbergs-ff/225889", "h": "2026-12-29", "w": 1, "q": 0.5}
+{"d": "2026-12-30", "t": "Falkenbergs FF", "f": "trupp", "p": 0, "x": "Mittbacken Mikkel Kannegaard i Hobro uppges vara mycket nära Falkenberg.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/uppgifter-mikkel-kannegaard-valdigt-nara-falkenbergs-ff/225889", "h": "2026-12-29", "w": 1, "q": 0.5, "z": "2026-12-31"},
+{"d": "2026-12-31", "t": "Falkenbergs FF", "f": "trupp", "p": 1, "x": "Mittbacken Mikkel Kannegaard är klar från Hobro på fyra år.", "s": "falkenbergsff.se", "u": "https://falkenbergsff.se/mikkel-kannegaard-till-fff", "h": "2026-12-30", "b": 1},
+{"d": "2026-12-31", "t": "IFK Göteborg", "f": "trupp", "p": 0.5, "x": "Arbnor Mucolli har förlängt till sommaren 2027, med option på två år till.", "s": "ifkgoteborg.se", "u": "https://ifkgoteborg.se/nyheter/nyheter/2026/vi-forlanger-med-arbnor/", "h": "2026-12-30", "b": 1},
+{"d": "2026-12-31", "t": "Hammarby IF", "f": "trupp", "p": 0, "x": "Olle Backlund i Norrby uppges vara klar för Hammarby, enligt Fotbollskanalens övergångslista.", "s": "Fotbollskanalen, övergångslistan", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/lista-alla-klara-overgangar-i-allsvenskan-vintern-2027", "w": 1, "q": 0.5}
 ]
 }
