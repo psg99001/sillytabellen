@@ -105,5 +105,5 @@ fetch('data.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(j=>{D
 // Besöksräknare: GoatCounter-koden här, tom sträng = av
 const GC='sillytabellen';
 if(GC&&!/claude/.test(location.hostname)){const c=document.createElement('script');c.async=true;c.src='https://gc.zgo.at/count.js';c.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.body.append(c);
-fetch(`https://${GC}.goatcounter.com/counter/TOTAL.json`).then(r=>r.json()).then(j=>{const n=String(j.count).replace(/\D/g,'').padStart(6,'0');$('gc').innerHTML=[...n].map(x=>`<i>${x}</i>`).join('')+'<span>besökare</span>';$('gc').hidden=false}).catch(()=>{})}
+fetch(`https://${GC}.goatcounter.com/counter/TOTAL.json?t=${Math.floor(Date.now()/36e5)}`).then(r=>r.json()).then(j=>{const n=String(j.count).replace(/\D/g,'').padStart(6,'0');$('gc').innerHTML=[...n].map(x=>`<i>${x}</i>`).join('')+'<span>besökare</span>';$('gc').hidden=false}).catch(()=>{})}
 }</script></body></html>
