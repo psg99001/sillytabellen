@@ -1,8 +1,8 @@
 {
-"updated":"2026-12-31",
-"headline":"Falkenberg får in ny mittback",
-"note":"Falkenberg värvar Mikkel Kannegaard från Hobro men ligger kvar sist, och IFK Göteborg behåller Arbnor Mucolli. Hammarby leder före Sirius. Räknar man med ryktena lyfter AIK, där Jimmy Thelin uppges vara nära tränarjobbet.",
-"cover":"Forumsnacket är hittills bara bedömt för Malmö FF. Inga träningsmatcher eller cupmatcher är inräknade än. Långtidsskador är hittills bara bedömda för Malmö FF. Utgående avtal är kontrollerade för alla lag den 31 december.",
+"updated":"2027-01-01",
+"headline":"Kebbeh byter Hammarby mot Mjällby",
+"note":"Mjällby värvar Suwaibou Kebbeh från Hammarby, Falkenberg behåller målvakten Gustav Lillienberg och två spelare lämnar Djurgården. Inget lag byter plats: Hammarby leder före Sirius och Falkenberg är kvar sist. Räknar man med ryktena lyfter AIK, där Jimmy Thelin uppges vara nära tränarjobbet.",
+"cover":"Forumsnacket är hittills bara bedömt för Malmö FF. Inga träningsmatcher eller cupmatcher är inräknade än. Långtidsskador är hittills bara bedömda för Malmö FF. Utgående avtal är kontrollerade för alla lag den 1 januari.",
 "teams":[
 {"n": "IK Sirius", "p": 64, "l10": 19, "gd": 25},
 {"n": "Hammarby IF", "p": 61, "l10": 24, "gd": 38},
@@ -96,7 +96,7 @@
 {"d": "2026-12-29", "t": "GAIS", "f": "trupp", "p": -1.5, "x": "Mittbacken Robin Frej och anfallaren Nikola Vasic.", "s": "Fotbolltransfers, utgående kontrakt", "u": "https://fotbolltransfers.com/nyheter/lista-30-allsvenska-spelare-som-kan-varvas-gratis/225419", "k": 1},
 {"d": "2026-12-29", "t": "GAIS", "f": "trupp", "p": -0.5, "x": "Christos Gravius, Mohamed Bawa och Alvin Didriksson lämnar.", "s": "gais.se", "u": "https://www.gais.se/nyheter/tre-spelare-lamnar-gais-p0x31", "h": "2026-12-04", "b": 1},
 {"d": "2026-12-29", "t": "Malmö FF", "f": "trupp", "p": -1.5, "x": "Lagikonen Anders Christiansen, vars avtal går till och med januari.", "s": "Fotbolltransfers, utgående kontrakt", "u": "https://fotbolltransfers.com/nyheter/lista-30-allsvenska-spelare-som-kan-varvas-gratis/225419", "k": 1},
-{"d": "2026-12-29", "t": "AIK", "f": "trupp", "p": -1, "x": "Mittfältarna Martin Ellingsen och Abdihakim Ali.", "s": "Fotbolltransfers, utgående kontrakt", "u": "https://fotbolltransfers.com/nyheter/lista-30-allsvenska-spelare-som-kan-varvas-gratis/225419", "k": 1},
+{"d": "2026-12-29", "t": "AIK", "f": "trupp", "p": -1, "x": "Mittfältarna Martin Ellingsen och Abdihakim Ali, som går till Sparta Rotterdam.", "s": "Fotbolltransfers, utgående kontrakt", "u": "https://fotbolltransfers.com/nyheter/lista-30-allsvenska-spelare-som-kan-varvas-gratis/225419", "k": 1},
 {"d": "2026-12-29", "t": "IFK Göteborg", "f": "trupp", "p": -0.5, "x": "Yttern Arbnor Mucolli.", "s": "Fotbolltransfers, utgående kontrakt", "u": "https://fotbolltransfers.com/nyheter/lista-30-allsvenska-spelare-som-kan-varvas-gratis/225419", "k": 1},
 {"d": "2026-12-29", "t": "IF Brommapojkarna", "f": "trupp", "p": -1.5, "x": "Rasmus Örqvist, 18 starter 2026, lämnar när kontraktet går ut.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/officiellt-rasmus-orqvist-lamnar-brommapojkarna/225874", "h": "2026-12-28"},
 {"d": "2026-12-29", "t": "IF Brommapojkarna", "f": "trupp", "p": -2, "x": "Mittfältarna Wilmer Odefalk och Serge-Junior Martinsson Ngouali.", "s": "Fotbolltransfers, utgående kontrakt", "u": "https://fotbolltransfers.com/nyheter/lista-30-allsvenska-spelare-som-kan-varvas-gratis/225419", "k": 1},
@@ -120,6 +120,13 @@
 {"d": "2026-12-30", "t": "Falkenbergs FF", "f": "trupp", "p": 0, "x": "Mittbacken Mikkel Kannegaard i Hobro uppges vara mycket nära Falkenberg.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/uppgifter-mikkel-kannegaard-valdigt-nara-falkenbergs-ff/225889", "h": "2026-12-29", "w": 1, "q": 0.5, "z": "2026-12-31"},
 {"d": "2026-12-31", "t": "Falkenbergs FF", "f": "trupp", "p": 1, "x": "Mittbacken Mikkel Kannegaard är klar från Hobro på fyra år.", "s": "falkenbergsff.se", "u": "https://falkenbergsff.se/mikkel-kannegaard-till-fff", "h": "2026-12-30", "b": 1},
 {"d": "2026-12-31", "t": "IFK Göteborg", "f": "trupp", "p": 0.5, "x": "Arbnor Mucolli har förlängt till sommaren 2027, med option på två år till.", "s": "ifkgoteborg.se", "u": "https://ifkgoteborg.se/nyheter/nyheter/2026/vi-forlanger-med-arbnor/", "h": "2026-12-30", "b": 1},
-{"d": "2026-12-31", "t": "Hammarby IF", "f": "trupp", "p": 0, "x": "Olle Backlund i Norrby uppges vara klar för Hammarby, enligt Fotbollskanalens övergångslista.", "s": "Fotbollskanalen, övergångslistan", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/lista-alla-klara-overgangar-i-allsvenskan-vintern-2027", "w": 1, "q": 0.5}
+{"d": "2026-12-31", "t": "Hammarby IF", "f": "trupp", "p": 0, "x": "Olle Backlund i Norrby uppges vara klar för Hammarby, enligt Fotbollskanalens övergångslista.", "s": "Fotbollskanalen, övergångslistan", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/lista-alla-klara-overgangar-i-allsvenskan-vintern-2027", "w": 1, "q": 0.5, "z": "2027-01-01"},
+{"d": "2027-01-01", "t": "Hammarby IF", "f": "trupp", "p": 0.5, "x": "Högerbacken Olle Backlund är klar från Norrby på tre år.", "s": "hammarbyfotboll.se", "u": "https://www.hammarbyfotboll.se/nyheter/hammarby-vaervar-olle-backlund/", "h": "2026-12-30", "b": 1},
+{"d": "2027-01-01", "t": "Hammarby IF", "f": "trupp", "p": -0.5, "x": "Anfallaren Suwaibou Kebbeh, nio allsvenska matcher 2026, säljs till Mjällby.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/officiellt-hammarby-saljer-kebbeh", "h": "2026-12-31", "b": 1},
+{"d": "2027-01-01", "t": "Mjällby AIF", "f": "trupp", "p": 0.5, "x": "Anfallaren Suwaibou Kebbeh är klar från Hammarby.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/officiellt-hammarby-saljer-kebbeh", "h": "2026-12-31", "b": 1},
+{"d": "2027-01-01", "t": "Falkenbergs FF", "f": "trupp", "p": 0.5, "x": "Målvakten Gustav Lillienberg har förlängt på tre år.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/klart-lillienberg-skriver-nytt-kontrakt-med-falkenberg", "h": "2026-12-31", "b": 1},
+{"d": "2027-01-01", "t": "Djurgårdens IF", "f": "trupp", "p": -0.5, "x": "Kalipha Jawla och Melvin Vucenovic Persson lämnar klubben.", "s": "Bollsvenskan", "u": "https://bollsvenskan.se/nyhetsflode/?post_id=1cd1f086-8c1b-af4b-e778-a1c4e04a29ce", "h": "2026-12-31", "b": 1},
+{"d": "2027-01-01", "t": "Djurgårdens IF", "f": "trupp", "p": 0, "x": "Anfallaren Kristian Lien uppges vara föremål för förhandlingar med Konyaspor, enligt turkiska medier.", "s": "Bollsvenskan", "u": "https://bollsvenskan.se/turkiska-uppgifter-lien-i-harda-forhandlingar-med-konyaspor-klubben-forsoker-pressa-ned-lon-och-overgangssumma/", "h": "2026-12-31", "w": 1, "q": -1},
+{"d": "2027-01-01", "t": "Hammarby IF", "f": "trupp", "p": 0, "x": "Slovan Bratislava uppges ha lagt bud på mittfältaren Markus Karlsson.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/uppgifter-slovan-bratislava-har-lagt-bud-pa-markus-karlsson", "h": "2026-12-31", "w": 1, "q": -0.5}
 ]
 }
