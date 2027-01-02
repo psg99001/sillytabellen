@@ -1,8 +1,8 @@
 {
-"updated":"2027-01-01",
-"headline":"Kebbeh byter Hammarby mot Mjällby",
-"note":"Mjällby värvar Suwaibou Kebbeh från Hammarby, Falkenberg behåller målvakten Gustav Lillienberg och två spelare lämnar Djurgården. Inget lag byter plats: Hammarby leder före Sirius och Falkenberg är kvar sist. Räknar man med ryktena lyfter AIK, där Jimmy Thelin uppges vara nära tränarjobbet.",
-"cover":"Forumsnacket är hittills bara bedömt för Malmö FF. Inga träningsmatcher eller cupmatcher är inräknade än. Långtidsskador är hittills bara bedömda för Malmö FF. Utgående avtal är kontrollerade för alla lag den 1 januari.",
+"updated":"2027-01-02",
+"headline":"Mjällby faller under Örgryte",
+"note":"Mjällby står utan tränare sedan Andreas Brännström lämnat, vilket räknas in först i dag, och halkar ner till plats 14. Västerås SK behåller Simon Gefvert till och med 2028 och är kvar på plats 7, strax bakom Elfsborg och GAIS. Räknar man med ryktena går Västerås förbi Elfsborg.",
+"cover":"Forumsnacket är hittills bara bedömt för Malmö FF. Inga träningsmatcher eller cupmatcher är inräknade än. Långtidsskador är hittills bara bedömda för Malmö FF. Utgående avtal är kontrollerade för alla lag den 2 januari.",
 "teams":[
 {"n": "IK Sirius", "p": 64, "l10": 19, "gd": 25},
 {"n": "Hammarby IF", "p": 61, "l10": 24, "gd": 38},
@@ -127,6 +127,10 @@
 {"d": "2027-01-01", "t": "Falkenbergs FF", "f": "trupp", "p": 0.5, "x": "Målvakten Gustav Lillienberg har förlängt på tre år.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/klart-lillienberg-skriver-nytt-kontrakt-med-falkenberg", "h": "2026-12-31", "b": 1},
 {"d": "2027-01-01", "t": "Djurgårdens IF", "f": "trupp", "p": -0.5, "x": "Kalipha Jawla och Melvin Vucenovic Persson lämnar klubben.", "s": "Bollsvenskan", "u": "https://bollsvenskan.se/nyhetsflode/?post_id=1cd1f086-8c1b-af4b-e778-a1c4e04a29ce", "h": "2026-12-31", "b": 1},
 {"d": "2027-01-01", "t": "Djurgårdens IF", "f": "trupp", "p": 0, "x": "Anfallaren Kristian Lien uppges vara föremål för förhandlingar med Konyaspor, enligt turkiska medier.", "s": "Bollsvenskan", "u": "https://bollsvenskan.se/turkiska-uppgifter-lien-i-harda-forhandlingar-med-konyaspor-klubben-forsoker-pressa-ned-lon-och-overgangssumma/", "h": "2026-12-31", "w": 1, "q": -1},
-{"d": "2027-01-01", "t": "Hammarby IF", "f": "trupp", "p": 0, "x": "Slovan Bratislava uppges ha lagt bud på mittfältaren Markus Karlsson.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/uppgifter-slovan-bratislava-har-lagt-bud-pa-markus-karlsson", "h": "2026-12-31", "w": 1, "q": -0.5}
+{"d": "2027-01-01", "t": "Hammarby IF", "f": "trupp", "p": 0, "x": "Slovan Bratislava uppges ha lagt bud på mittfältaren Markus Karlsson.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/artiklar/allsvenskan/uppgifter-slovan-bratislava-har-lagt-bud-pa-markus-karlsson", "h": "2026-12-31", "w": 1, "q": -0.5},
+{"d": "2027-01-02", "t": "Västerås SK", "f": "trupp", "p": 1.5, "x": "Simon Gefvert har förlängt till och med 2028. Han startade alla 30 matcher 2026.", "s": "vskfotboll.nu", "u": "https://www.vskfotboll.nu/gefvert-stannar-i-vsk-klar-for-ytterligare-tva-ar/", "h": "2027-01-01", "b": 1},
+{"d": "2027-01-02", "t": "Mjällby AIF", "f": "tranare", "p": -3, "x": "Andreas Brännström har lämnat som tränare. Ingen ersättare är klar.", "s": "Fotbolltransfers", "u": "https://fotbolltransfers.com/nyheter/officiellt-andreas-brannstrom-lamnar-mjallby-aif/224798"},
+{"d": "2027-01-02", "t": "Mjällby AIF", "f": "tranare", "p": 0, "x": "Johan Vennberg i Kongsvinger uppges vara aktuell som ny tränare, enligt Expressen.", "s": "Fotbollskanalen", "u": "https://www.fotbollskanalen.se/bloggar/sillybloggen/uppgifter-mjallby-i-kontakt-med-vennberg-och-wichmann", "h": "2027-01-01", "w": 1, "q": 0.5},
+{"d": "2027-01-02", "t": "IFK Norrköping", "f": "trupp", "p": 1, "x": "Elias Jemal och målvakten Hugo Fagerberg köps loss efter sina lån.", "s": "Bollsvenskan", "u": "https://bollsvenskan.se/officiellt-ifk-norrkoping-koper-loss-elias-jemal-kontrakt-till-2029/"}
 ]
 }
